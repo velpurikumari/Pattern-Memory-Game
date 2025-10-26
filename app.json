@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Pattern Game",
+    "slug": "Pattern-game",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/patternicon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/patternicon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#6200ee"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.Patterngame"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/patternicon.png",
+        "backgroundColor": "#6200ee"
+      },
+      "package": "com.yourcompany.Patterngame",
+      "versionCode": 1,
+      "permissions": []
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "c201e893-7b1a-4b81-b496-3c5cc2f822c4"
+      }
+    }
+  }
+}
